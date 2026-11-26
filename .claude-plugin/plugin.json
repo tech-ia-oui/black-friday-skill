@@ -1,0 +1,10 @@
+{
+  "name": "black-friday",
+  "version": "1.0.0",
+  "description": "Démasque les fausses promos du Black Friday : vrai prix (règle des 30 jours), boutique fiable, abonnement caché, meilleur prix pour ta liste d'envies et tes droits après l'achat.",
+  "author": { "name": "Tiao Bounkhong (Tech·IA·Oui)", "url": "https://www.instagram.com/tech.ia.oui/" },
+  "homepage": "https://bounkhong.de/deal",
+  "repository": "https://github.com/tech-ia-oui/black-friday-skill",
+  "license": "MIT",
+  "keywords": ["black friday", "promo", "prix barré", "bon plan", "consommation", "france"]
+}
